@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PoC//Local//NE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Nepali Holidays & Festivals (PoC Test)
+BEGIN:VEVENT
+UID:88027259-b179-5b43-bd06-90879184eb4f
+DTSTAMP:20261221T141516Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:परीक्षण पर्व १
+DESCRIPTION:यो परीक्षणका लागि बनाइए
+ को काल्पनिक कार्यक्रम हो।\nम
+ िति: १ वैशाख २०८३\nबार: मंगलबा
+ र\nस्रोत: परीक्षणका लागि सिर
+ ्जित काल्पनिक डेटा\nसार्वजन
+ िक बिदा: देशभर
+END:VEVENT
+BEGIN:VEVENT
+UID:e064e844-d5c6-5ec2-8d38-d4da058caedd
+DTSTAMP:20261221T141516Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:परीक्षण पर्व २
+DESCRIPTION:यो परीक्षणका लागि बनाइए
+ को काल्पनिक कार्यक्रम हो।\nम
+ िति: १ वैशाख २०८३\nबार: मंगलबा
+ र\nस्रोत: परीक्षणका लागि सिर
+ ्जित काल्पनिक डेटा\nपर्व: का
+ ल्पनिक क्षेत्र क
+END:VEVENT
+BEGIN:VEVENT
+UID:912b3819-4937-55ec-97c5-3f750098c171
+DTSTAMP:20261221T141516Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:परीक्षण पर्व ३
+DESCRIPTION:यो परीक्षणका लागि बनाइए
+ को काल्पनिक कार्यक्रम हो।\nम
+ िति: २ वैशाख २०८३\nबार: बुधबार
+ \nस्रोत: परीक्षणका लागि सिर्
+ जित काल्पनिक डेटा\nसार्वजनि
+ क बिदा: काल्पनिक क्षेत्र ख\nप
+ र्व: काल्पनिक समुदाय क
+END:VEVENT
+BEGIN:VEVENT
+UID:072325d4-b44a-5983-bc5a-1fa82ce867ef
+DTSTAMP:20261221T141516Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:परीक्षण पर्व ३
+DESCRIPTION:यो परीक्षणका लागि बनाइए
+ को काल्पनिक कार्यक्रम हो।\nम
+ िति: २ वैशाख २०८३\nबार: बुधबार
+ \nस्रोत: परीक्षणका लागि सिर्
+ जित काल्पनिक डेटा\nसार्वजनि
+ क बिदा: काल्पनिक समुदाय ख\nपर
+ ्व: देशभर
+END:VEVENT
+BEGIN:VEVENT
+UID:36b16db8-cc77-5d63-ab37-00ed51bccc57
+DTSTAMP:20261221T141516Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:परीक्षण उत्सव ४
+DESCRIPTION:यो परीक्षणका लागि बनाइए
+ को काल्पनिक कार्यक्रम हो।\nम
+ िति: ३ वैशाख २०८३\nबार: बिहीबा
+ र\nस्रोत: परीक्षणका लागि सिर
+ ्जित काल्पनिक डेटा\nपर्व: दे
+ शभर\nपरीक्षण: क\, ख\; ग \\ घ\nयो लाम
+ ो विवरण अक्षर सुरक्षित राखे
+ र पङ्क्ति विभाजन जाँच्न तया
+ र गरिएको हो।
+END:VEVENT
+BEGIN:VEVENT
+UID:afb2052a-9f53-587f-a73d-9711c666795b
+DTSTAMP:20261221T141516Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:परीक्षण बिदा ५
+DESCRIPTION:यो परीक्षणका लागि बनाइए
+ को काल्पनिक कार्यक्रम हो।\nम
+ िति: ४ वैशाख २०८३\nबार: शुक्रब
+ ार\nस्रोत: परीक्षणका लागि सि
+ र्जित काल्पनिक डेटा\nसार्वज
+ निक बिदा: काल्पनिक क्षेत्र क
+END:VEVENT
+BEGIN:VEVENT
+UID:af8aa33c-fe78-50b9-9db9-f73d963cb604
+DTSTAMP:20261221T141516Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+SUMMARY:परीक्षण पर्व ६
+DESCRIPTION:यो परीक्षणका लागि बनाइए
+ को काल्पनिक कार्यक्रम हो।\nम
+ िति: ५ वैशाख २०८३\nबार: शनिबार
+ \nस्रोत: परीक्षणका लागि सिर्
+ जित काल्पनिक डेटा\nपर्व: काल
+ ्पनिक समुदाय ख
+END:VEVENT
+BEGIN:VEVENT
+UID:b4385520-0134-5d9c-9647-0b5f8db1c4f9
+DTSTAMP:20261221T141516Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:परीक्षण उत्सव ७
+DESCRIPTION:यो परीक्षणका लागि बनाइए
+ को काल्पनिक कार्यक्रम हो।\nम
+ िति: ६ वैशाख २०८३\nबार: आइतबार
+ \nस्रोत: परीक्षणका लागि सिर्
+ जित काल्पनिक डेटा\nसार्वजनि
+ क बिदा: देशभर\nपर्व: देशभर
+END:VEVENT
+END:VCALENDAR
