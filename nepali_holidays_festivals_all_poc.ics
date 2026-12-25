@@ -4,30 +4,33 @@ PRODID:-//PoC//Local//NE
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Nepali Holidays & Festivals (PoC Test)
 BEGIN:VEVENT
+SEQUENCE:1
 UID:88027259-b179-5b43-bd06-90879184eb4f
-DTSTAMP:20261221T141516Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260414
 DTEND;VALUE=DATE:20260415
-SUMMARY:परीक्षण पर्व १
+SUMMARY:परीक्षण पर्व १ संशोधित
 DESCRIPTION:यो परीक्षणका लागि बनाइए
  को काल्पनिक कार्यक्रम हो।\nम
  िति: १ वैशाख २०८३\nबार: मंगलबा
  र\nस्रोत: परीक्षणका लागि सिर
  ्जित काल्पनिक डेटा\nसार्वजन
- िक बिदा: देशभर
+ िक बिदा: देशभर\nपरीक्षण विवर
+ ण संशोधित।
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:1
 UID:e064e844-d5c6-5ec2-8d38-d4da058caedd
-DTSTAMP:20261221T141516Z
-DTSTART;VALUE=DATE:20260414
-DTEND;VALUE=DATE:20260415
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
 SUMMARY:परीक्षण पर्व २
 DESCRIPTION:यो परीक्षणका लागि बनाइए
  को काल्पनिक कार्यक्रम हो।\nम
- िति: १ वैशाख २०८३\nबार: मंगलबा
- र\nस्रोत: परीक्षणका लागि सिर
- ्जित काल्पनिक डेटा\nपर्व: का
- ल्पनिक क्षेत्र क
+ िति: ७ वैशाख २०८३\nबार: सोमबार
+ \nस्रोत: परीक्षणका लागि सिर्
+ जित काल्पनिक डेटा\nपर्व: काल
+ ्पनिक क्षेत्र क
 END:VEVENT
 BEGIN:VEVENT
 UID:912b3819-4937-55ec-97c5-3f750098c171
@@ -74,19 +77,6 @@ DESCRIPTION:यो परीक्षणका लागि बनाइए
  र गरिएको हो।
 END:VEVENT
 BEGIN:VEVENT
-UID:afb2052a-9f53-587f-a73d-9711c666795b
-DTSTAMP:20261221T141516Z
-DTSTART;VALUE=DATE:20260417
-DTEND;VALUE=DATE:20260418
-SUMMARY:परीक्षण बिदा ५
-DESCRIPTION:यो परीक्षणका लागि बनाइए
- को काल्पनिक कार्यक्रम हो।\nम
- िति: ४ वैशाख २०८३\nबार: शुक्रब
- ार\nस्रोत: परीक्षणका लागि सि
- र्जित काल्पनिक डेटा\nसार्वज
- निक बिदा: काल्पनिक क्षेत्र क
-END:VEVENT
-BEGIN:VEVENT
 UID:af8aa33c-fe78-50b9-9db9-f73d963cb604
 DTSTAMP:20261221T141516Z
 DTSTART;VALUE=DATE:20260418
@@ -111,5 +101,19 @@ DESCRIPTION:यो परीक्षणका लागि बनाइए
  \nस्रोत: परीक्षणका लागि सिर्
  जित काल्पनिक डेटा\nसार्वजनि
  क बिदा: देशभर\nपर्व: देशभर
+END:VEVENT
+BEGIN:VEVENT
+SEQUENCE:0
+UID:7b700ae2-17f2-51f0-8c98-6c582dfba658
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:परीक्षण पर्व ८
+DESCRIPTION:यो परीक्षणका लागि बनाइए
+ को काल्पनिक कार्यक्रम हो।\nम
+ िति: ८ वैशाख २०८३\nबार: मंगलबा
+ र\nस्रोत: परीक्षणका लागि सिर
+ ्जित काल्पनिक डेटा\nपर्व: दे
+ शभर
 END:VEVENT
 END:VCALENDAR
